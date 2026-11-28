@@ -1,92 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>egc1</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050805">
+    <meta name="description" content="EGC1 instrument manual and local sample preparation tools.">
+    <title>EGC1 — egc.one</title>
+    <link rel="icon" href="egc1.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inconsolata:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Orbitron', 'Courier New', monospace;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            background: #000;
-            background-image: 
-                repeating-linear-gradient(
-                    0deg,
-                    rgba(0, 255, 0, 0.03) 0px,
-                    transparent 1px,
-                    transparent 2px,
-                    rgba(0, 255, 0, 0.03) 3px
-                );
-            padding: 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .logo {
-            max-width: 450px;
-            width: 100%;
-            height: auto;
-            margin-bottom: 2.5rem;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .email-link {
-            color: #00ff00;
-            text-decoration: none;
-            font-family: 'Inconsolata', monospace;
-            font-size: 1rem;
-            font-weight: 400;
-            text-transform: lowercase;
-            text-shadow: 
-                0 0 10px rgba(0, 255, 0, 0.8),
-                0 0 20px rgba(0, 255, 0, 0.5);
-            transition: all 0.3s;
-            position: relative;
-            z-index: 1;
-            padding: 0.5rem 1rem;
-            border: 2px solid #00ff00;
-            box-shadow: 
-                0 0 10px rgba(0, 255, 0, 0.5),
-                inset 0 0 10px rgba(0, 255, 0, 0.1);
-        }
-        
-        .manual-link {
-            margin-bottom: 1rem;
-            font-size: 1.1rem;
-        }
-
-        .email-link:hover {
-            color: #000;
-            background-color: #00ff00;
-            box-shadow: 
-                0 0 20px rgba(0, 255, 0, 0.8),
-                0 0 40px rgba(0, 255, 0, 0.6),
-                inset 0 0 20px rgba(0, 0, 0, 0.2);
-            transform: scale(1.05);
-        }
-        .tool-link {
-            margin-bottom: 1.25rem;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&amp;family=Inconsolata:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <img src="egc1.png" alt="egc1 logo" class="logo">
-    <a href="manual/" class="email-link manual-link">instrument manual</a>
-    <a href="classifier/" class="email-link tool-link">prepare samples</a>
-    <a href="mailto:will@egc.one" class="email-link">will@egc.one</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+        <header class="site-header">
+            <a class="brand" href="./" aria-label="egc.one home"><img src="egc1.png" width="70" height="60" alt=""><span>egc.one</span></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="./" aria-current="page">Home</a>
+                <a href="manual/">Manual</a>
+                <a href="classifier/">Prepare</a>
+                <a href="classifier/review/">Review</a>
+                <a href="classifier/about.html">Help</a>
+            </nav>
+        </header>
+        <main id="main" class="home-content">
+            <img src="egc1.png" width="450" height="383" alt="EGC1" class="home-logo">
+            <div class="home-intro">
+                <p class="eyebrow"><span class="eyebrow-line"></span> EGC1</p>
+                <h1>EGC1</h1>
+                <p class="intro-copy">Instrument manual and sample preparation tools.</p>
+                <div class="home-links"><a href="manual/" class="button primary">instrument manual →</a><a href="classifier/" class="button quiet">prepare samples →</a><a href="classifier/review/" class="button quiet">review samples →</a></div>
+            </div>
+        </main>
+        <footer class="site-footer"><span>EGC1</span><a href="https://github.com/cheesypeas/egc1">Source code</a><a href="mailto:will@egc.one">will@egc.one</a></footer>
+    </div>
 </body>
 </html>

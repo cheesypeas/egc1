@@ -1,36 +1,3 @@
-:root {
-    color-scheme:dark;
-    --bg:#050805;
-    --panel:#0b100c;
-    --line:#203023;
-    --green:#7dff72;
-    --neon:#00ff00;
-    --muted:#91a593;
-    --text:#e6eee6;
-    --orange:#e8b86a;
-    --red:#ff8c82;
-    --mono:'Inconsolata','Courier New',monospace;
-    --display:'Orbitron','Courier New',monospace
-}
-* {
-    box-sizing:border-box
-}
-body {
-    margin:0;
-    background:var(--bg);
-    color:var(--text);
-    font:17px/1.5 var(--mono);
-    min-width:320px
-}
-body::before {
-    content:"";
-    position:fixed;
-    inset:0;
-    pointer-events:none;
-    z-index:4;
-    opacity:.16;
-    background:repeating-linear-gradient(0deg,transparent 0,transparent 3px,rgba(112,180,100,.1) 4px)
-}
 .ambient {
     position:absolute;
     top:0;
@@ -39,62 +6,6 @@ body::before {
     height:760px;
     pointer-events:none;
     background:radial-gradient(ellipse at 65% 22%,rgba(23,105,30,.11),transparent 60%)
-}
-button,input,select {
-    font:inherit
-}
-button,a,input,summary,canvas {
-    touch-action:manipulation
-}
-button {
-    cursor:pointer
-}
-button:disabled {
-    cursor:default;
-    opacity:.35
-}
-button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible {
-    outline:2px solid var(--green);
-    outline-offset:4px
-}
-a {
-    color:var(--green);
-    text-decoration:none
-}
-a:hover {
-    color:#b9ffb0
-}
-.shell {
-    position:relative;
-    max-width:1180px;
-    margin:auto;
-    padding:0 42px
-}
-.site-header {
-    height:137px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    border-bottom:1px solid #1b281d
-}
-.brand {
-    display:flex;
-    align-items:center;
-    gap:16px;
-    color:var(--text);
-    font-size:19px
-}
-.brand img {
-    width:70px;
-    height:auto;
-    object-fit:contain
-}
-.brand-slash {
-    color:#3f6046;
-    margin:0 6px
-}
-.brand-section {
-    color:var(--muted)
 }
 .local-badge {
     display:flex;
@@ -119,43 +30,9 @@ a:hover {
     background:#526956;
     box-shadow:none
 }
-.intro {
-    padding:57px 0 46px
-}
-.eyebrow {
-    font-size:12px;
-    letter-spacing:.14em;
-    color:var(--green);
-    display:flex;
-    gap:12px;
-    align-items:center;
-    margin:0 0 21px
-}
-.eyebrow-line {
-    width:30px;
-    height:1px;
-    background:var(--green)
-}
 .version {
     color:#526556;
     margin-left:2px
-}
-h1 {
-    font-family:var(--display);
-    font-size:clamp(32px,4.3vw,51px);
-    line-height:1.28;
-    letter-spacing:-.035em;
-    font-weight:600;
-    margin:0 0 24px
-}
-h1 span {
-    color:var(--green)
-}
-.intro-copy {
-    color:#a1b2a3;
-    font-size:18px;
-    margin:0 0 24px;
-    line-height:1.6
 }
 .principles {
     display:flex;
@@ -281,37 +158,6 @@ h2 {
     color:#87a18b;
     font-size:13px;
     margin:0
-}
-.button {
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:22px;
-    font-size:13px;
-    line-height:1.4;
-    padding:11px 16px;
-    min-height:41px;
-    border:1px solid #354b36;
-    border-radius:3px;
-    background:transparent;
-    color:var(--text);
-    white-space:nowrap;
-    transition:background .14s,border-color .14s
-}
-.button.primary {
-    color:#091408;
-    background:var(--green);
-    border-color:var(--green);
-    font-weight:700
-}
-.button.primary:hover:not(:disabled) {
-    background:#a4ff97;
-    border-color:#a4ff97;
-    box-shadow:0 0 22px #6fff6510
-}
-.button.quiet:hover:not(:disabled) {
-    border-color:#7da477;
-    background:#152119
 }
 .folder-note {
     margin:-10px 25px 24px;
@@ -904,23 +750,6 @@ tbody tr.selected td:first-child {
     font:11px var(--mono);
     color:#91a88f
 }
-.site-footer {
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:15px;
-    border-top:1px solid #203125;
-    padding:23px 0 35px;
-    font-size:11px;
-    color:#66856d
-}
-.site-footer>a:first-child {
-    font-weight:700;
-    color:#a6bca1
-}
-.site-footer>a:last-child {
-    color:#748f77
-}
 .audition {
     position:fixed;
     z-index:6;
@@ -1065,25 +894,14 @@ tbody tr.selected td:first-child {
     white-space:nowrap;
     border:0
 }
-[hidden] {
-    display:none!important
-}
 .about {
     max-width:790px;
-    padding:35px 0 65px
+    padding-bottom:65px
 }
-.about h1 {
-    font-size:30px
-}
-.about h2 {
-    font-family:var(--display);
-    font-size:15px;
-    color:var(--green);
-    margin-top:34px
-}
-.about p,.about li {
+.about p:not(.eyebrow),.about li {
     color:#a7b8a8;
-    font-size:15px
+    font-size:17px;
+    line-height:1.65
 }
 .about code {
     font-family:var(--mono);
@@ -1093,15 +911,6 @@ tbody tr.selected td:first-child {
     padding-left:20px
 }
 @media(max-width:850px) {
-    .shell {
-        padding:0 25px
-    }
-    .site-header {
-        height:105px
-    }
-    .intro {
-        padding:42px 0 35px
-    }
     .drop-zone {
         gap:15px;
         padding:20px
@@ -1114,10 +923,6 @@ tbody tr.selected td:first-child {
     }
     .folder-icon {
         width:38px
-    }
-    .button {
-        font-size:12px;
-        padding:10px 13px
     }
     .options {
         gap:18px
@@ -1168,22 +973,6 @@ tbody tr.selected td:first-child {
     }
 }
 @media(max-width:600px) {
-    .shell {
-        padding:0 18px
-    }
-    .site-header {
-        height:91px
-    }
-    .brand {
-        gap:9px;
-        font-size:15px
-    }
-    .brand img {
-        width:49px
-    }
-    .brand-slash {
-        margin:0 2px
-    }
     .local-badge {
         padding:0;
         border:0;
@@ -1193,22 +982,6 @@ tbody tr.selected td:first-child {
     .local-badge .status-dot {
         width:4px;
         height:4px
-    }
-    .intro {
-        padding-top:33px
-    }
-    .eyebrow {
-        font-size:10px;
-        margin-bottom:17px
-    }
-    h1 {
-        font-size:31px;
-        line-height:1.35;
-        margin-bottom:19px
-    }
-    .intro-copy {
-        font-size:14px;
-        margin-bottom:20px
     }
     .desktop-break {
         display:none
@@ -1442,11 +1215,6 @@ tbody tr.selected td:first-child {
     }
     .how-it-works p {
         font-size:12px
-    }
-    .site-footer {
-        font-size:10px;
-        flex-wrap:wrap;
-        padding:20px 0 25px
     }
     .site-footer>span {
         display:none

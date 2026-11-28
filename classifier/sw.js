@@ -1,5 +1,5 @@
-const CACHE = 'egc-sample-lab-shell-v23';
-const SHELL = ['./review/', './review/index.html', './review/style.css', './review/site.css', './review/app.js', './review/bootstrap.js', './review/library.js', './', './index.html', './style.css', './app.js', './audio.js', './taxonomy.js', './storage.js',
+const CACHE = 'egc-sample-lab-shell-v24';
+const SHELL = ['../site.css', './review/', './review/index.html', './review/style.css', './review/site.css', './review/app.js', './review/bootstrap.js', './review/library.js', './', './index.html', './style.css', './app.js', './audio.js', './taxonomy.js', './storage.js',
     './pipeline.js', './preparation.js', './instrument-export.js', './review/admission.js', './review/inventory.js', './review/dashboard.js', './review/collection.js', './worker.js', './inference.js', './assets.json', './prototypes.json', './mel-filters.json',
     './about.html', '../egc1.png', './vendor/analysis.mjs', './vendor/analysis.wasm',
     './vendor/ort.wasm.min.mjs', './vendor/ort-wasm-simd-threaded.mjs', './vendor/ort-wasm-simd-threaded.wasm'];
@@ -32,7 +32,8 @@ self.addEventListener('activate', event => {
 });
 self.addEventListener('fetch', event => {
     const url = new URL(event.request.url);
-    if (event.request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(new URL('./', self.location.href).pathname)) { return; }
+    const sharedStyle = url.pathname === new URL('../site.css', self.location.href).pathname;
+    if (event.request.method !== 'GET' || url.origin !== self.location.origin || (!sharedStyle && !url.pathname.startsWith(new URL('./', self.location.href).pathname))) { return; }
     event.respondWith((async () => {
         const cache = await caches.open(CACHE);
         const cached = await cache.match(event.request, {ignoreSearch: true});
