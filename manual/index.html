@@ -5,17 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="The egc1 instrument manual. Learn the controls, record your first loop, sample audio, and perform with EGC1.">
     <meta name="theme-color" content="#050805">
-    <title>Instrument manual — egc1</title>
+    <title>Instrument manual — egc.one</title>
+    <link rel="icon" href="../egc1.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&amp;family=Inconsolata:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../site.css">
     <link rel="stylesheet" href="manual.css">
     <script src="manual.js" defer></script>
 </head>
 <body>
     <a class="skip" href="#main">Skip to manual</a>
-    <header class="masthead">
-        <a class="brand" href="../" aria-label="egc1 home"><img src="../egc1.png" alt="egc1"><span>Instrument manual</span></a>
-        <div class="header-actions"><a href="#shortcuts">Quick reference</a><button id="print-manual" class="enhancement" hidden type="button">Print / PDF</button></div>
-    </header>
-    <div class="shell">
+    <div class="shell"><header class="site-header">
+            <a class="brand" href="../" aria-label="egc.one home"><img src="../egc1.png" width="70" height="60" alt=""><span>egc.one</span></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="../">Home</a>
+                <a href="../manual/" aria-current="page">Manual</a>
+                <a href="../classifier/">Prepare</a>
+                <a href="../classifier/review/">Review</a>
+                <a href="../classifier/about.html">Help</a>
+            </nav>
+        </header></div>
+    <div class="shell manual-shell">
         <aside class="sidebar">
             <details id="contents" open>
                 <summary>In this manual</summary>
@@ -37,15 +48,17 @@
                 <p class="sidebar-note">Keys are numbered <strong>1–8, left to right.</strong></p>
             </details>
         </aside>
-        <main id="main">
+        <main id="main" class="prose">
             <div class="manual-header">
+                <p class="eyebrow"><span class="eyebrow-line"></span> EGC1</p>
                 <h1>Instrument manual</h1>
                 <p>Controls and operation for EGC1. Updated 12 November 2026.</p>
             </div>
 
+            <div class="manual-actions"><a href="#shortcuts">Quick reference</a><button id="print-manual" class="button quiet enhancement" hidden type="button">Print / PDF</button></div>
             <div class="search enhancement" hidden role="search" aria-label="Search manual">
                 <label for="manual-search">Search the manual</label>
-                <div class="search-line"><input id="manual-search" type="search" placeholder="Search" autocomplete="off" aria-controls="manual-content" aria-describedby="search-status"><button type="button" id="clear-search">Clear</button></div>
+                <div class="search-line"><input id="manual-search" type="search" placeholder="Search" autocomplete="off" aria-controls="manual-content" aria-describedby="search-status"><button type="button" class="button quiet" id="clear-search">Clear</button></div>
                 <output id="search-status" aria-live="polite"></output>
             </div>
 
@@ -179,7 +192,7 @@
                     <h2>Joystick &amp; effects</h2>
                     <p>Each direction has two parameters. Hold a direction and turn the <kbd>Right knob</kbd> to adjust the selected parameter. Click it to select the other member. Continuous pairs engage together; repeat/reverse and 303 Accent/Slide act independently.</p>
                     <div class="callout"><p><strong>Mode chooses the bank.</strong> Play mode uses mix effects (Set B). Channel mode uses sampler or 303 effects (Set A). Tap <kbd>Mode</kbd> to switch. These tables describe the instrument; choosing a table here does not control it.</p></div>
-                    <div class="bank-tabs enhancement" hidden role="group" aria-label="View an effects map"><button type="button" data-bank="bank-play" aria-pressed="true" aria-controls="bank-play">Play / mix</button><button type="button" data-bank="bank-sampler" aria-pressed="false" aria-controls="bank-sampler">Channel / sampler</button><button type="button" data-bank="bank-303" aria-pressed="false" aria-controls="bank-303">Channel / 303</button></div>
+                    <div class="bank-tabs enhancement" hidden role="group" aria-label="View an effects map"><button type="button" class="button quiet" data-bank="bank-play" aria-pressed="true" aria-controls="bank-play">Play / mix</button><button type="button" class="button quiet" data-bank="bank-sampler" aria-pressed="false" aria-controls="bank-sampler">Channel / sampler</button><button type="button" class="button quiet" data-bank="bank-303" aria-pressed="false" aria-controls="bank-303">Channel / 303</button></div>
                     <div class="bank-panel" id="bank-play">
                     <h3>Play mode · Mix effects · Set B</h3>
                     <p class="bank-summary">All eight channels.</p>
@@ -300,8 +313,9 @@
                     <details class="help"><summary>Manual version and installed setup</summary><p>This edition follows the local ToySequencer master and its pinned ToySampler source, checked on 12 November 2026. It includes current channel routing, unified note/FX recording, undo/redo, held-key editing and the fixed-anchor layouts. Older firmware or a host missing the matching plugins, MIDI mappings or feedback services may behave differently. ToyReverb and automatic USB mounting require their host components. This documentation update does not install software or establish the current rig’s readiness.</p></details>
                 </section>
             </div>
-            <footer class="footer"><span>egc1 / Instrument manual</span><a href="#main">Back to top</a><a href="mailto:will@egc.one">will@egc.one</a></footer>
+            <p class="back-to-top"><a href="#main">Back to top ↑</a></p>
         </main>
     </div>
+<div class="shell"><footer class="site-footer"><span>EGC1</span><a href="https://github.com/cheesypeas/egc1">Source code</a><a href="mailto:will@egc.one">will@egc.one</a></footer></div>
 </body>
 </html>

@@ -1,16 +1,9 @@
-/* Website framing uses the processor's stylesheet; keep player controls shared. */
+/* Website framing uses ../../site.css; keep native player controls shared. */
 .review-page {
     --amber:var(--orange);
     --error:var(--red);
 }
-.review-page h2,.review-page .eyebrow,.review-page .site-header .brand {
-    font-family:var(--mono);
-}
-.review-page .site-header .brand {
-    letter-spacing:normal;
-    font-weight:400;
-}
-.review-page .eyebrow { font-weight:400; }
+.review-page h2 { font-family:var(--mono); }
 .review-toolbar {
     display:flex;
     align-items:center;
@@ -24,10 +17,11 @@
 .review-page .review-folder {
     max-width:none;
     margin:0;
-    padding:40px 0 35px;
+    padding:57px 0 46px;
     border:0;
     background:transparent;
 }
+.review-page .review-folder > .eyebrow { color:var(--green); }
 .review-page .review-folder .intro-copy { color:#a1b2a3; }
 .review-page .review-folder .actions {
     padding:20px 25px;
@@ -98,7 +92,6 @@
     .review-page .app-shell { padding:0 18px; }
     .review-page .review-folder { padding:30px 0 25px; }
     .review-page .review-folder .actions { padding:16px; gap:10px; }
-    .review-page .site-header .brand { font-size:15px; }
     .review-page .item-heading h1 { font-size:26px; }
     .review-page .panel { padding:16px; }
     .review-toolbar { gap:10px; }
